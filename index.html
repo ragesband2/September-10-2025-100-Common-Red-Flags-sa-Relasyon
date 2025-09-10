@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>100 Red Flags sa Relasyon</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            color: #ff3333;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: #cccccc;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            margin-top: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #1e1e1e;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(255, 51, 51, 0.2);
+        }
+
+        th {
+            background-color: #ff3333;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #333;
+            transition: all 0.3s ease;
+        }
+
+        tr:hover {
+            background-color: #2a2a2a;
+        }
+
+        .category {
+            font-weight: bold;
+            color: #ff6666;
+        }
+
+        .flag-item {
+            cursor: pointer;
+            position: relative;
+            padding: 10px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .flag-item:hover {
+            background-color: rgba(255, 51, 51, 0.1);
+        }
+
+        /* Visual Effects */
+        .glow-effect {
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 5px #ff3333, 0 0 10px #ff3333, 0 0 15px #ff3333; }
+            to { text-shadow: 0 0 10px #ff6666, 0 0 20px #ff6666, 0 0 30px #ff6666; }
+        }
+
+        .hue-saturation {
+            filter: hue-rotate(180deg) saturate(200%);
+            transition: filter 2s ease-in-out;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 { font-size: 2em; }
+            th, td { padding: 10px; }
+            .flag-item { font-size: 0.9em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>100 Red Flags sa Relasyon</h1>
+            <p class="subtitle">Karaniwang mga babala na dapat mong pansinin</p>
+        </header>
+
+        <div class="table-container">
+            <table id="flagsTable">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Babala</th>
+                        <th>Kategorya</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Communication & Discussion -->
+                    <tr><td>1</td><td class="flag-item">Pagpigil sa pakikipag-usap: Tumatalimak o tumutol na magsalita.</td><td class="category">Komunikasyon at Pagtatalo</td></tr>
+                    <tr><td>2</td><td class="flag-item">Gaslighting: Pagpapanggap ng katinuan (halimbawa: "Ikaw ang may sakit sa ulo," "Hindi nangyari iyan").</td><td class="category">Komunikasyon at Pagtatalo</td></tr>
+                    <tr><td>3</td><td class="flag-item">Patuloy na pagpuna: Patuloy na pinupuna ang mga kahinaan, hindi nagbibigay ng parangal sa iyong lakas.</td><td class="category">Komunikasyon at Pagtatalo</td></tr>
+                    <tr><td>4</td><td class="flag-item">Paggamit ng depensa: Hindi kailanman tumatanggap ng responsibilidad; laging dinadala ang kasalanan sa iba.</td><td class="category">Komunikasyon at Pagtatalo</td></tr>
+                    <tr><td>5</td><td class="flag-item">Kontempto: Panlilibak, panlalait, pag-irapan, pagtawag ng masamang pangalan.</td><td class="category">Komunikasyon at Pagtatalo</td></tr>
+                    <tr><td>6</td><td class="flag-item">Pag-iwas: Tinatanggihan ang pagtalakay ng mahahalagang bagay o damdamin.</td><td class="category">Komunikasyon at Pagtatalo</td></tr>
+                    <tr><td>7</td><td class="flag-item">Pag-yell o pag-intimidate: Gumagamit ng boses o galit para dominahin ka.</td><td class="category">Komunikasyon at Pagtatalo</td></tr>
+                    <tr><td>8</td><td class="flag-item">Passive-aggressive: Sarkastikong komento, tahimik na pagtrato, backhanded compliment.</td><td class="category">Komunikasyon at Pagtatalo</td></tr>
+                    <tr><td>9</td><td class="flag-item">Mga kasinungalingan/omissions: Sinadyang manloloko o ipagtatago ang impormasyon.</td><td class="category">Komunikasyon at Pagtatalo</td></tr>
+                    <tr><td>10</td><td class="flag-item">Hindi kayang magpasalamat nang tapat: Nagbibigay ng dahilan imbes na tunay na panghihinayang.</td><td class="category">Komunikasyon at Pagtatalo</td></tr>
+                    
+                    <!-- Trust and Honesty -->
+                    <tr><td>11</td><td class="flag-item">Mga lihim: Itinatago ang mga kaibigan, gawain, o pinansyal na sitwasyon.</td><td class="category">Pagtitiwala at Katapatan</td></tr>
+                    <tr><td>12</td><td class="flag-item">Panlilingkod (emotional/physical): Sumusunod sa kasunduan tungkol sa eksklusibidad.</td><td class="category">Pagtitiwala at Katapatan</td></tr>
+                    <tr><td>13</td><td class="flag-item">Pangamba walang basehan: Akusasyon nang walang ebidensiya, hinihingi ng access sa iyong telepono/sosyal medya.</td><td class="category">Pagtitiwala at Katapatan</td></tr>
+                    <tr><td>14</td><td class="flag-item">Paghahanap sa iyong telepono/email nang walang pahintulot: Paglabag sa privacy.</td><td class="category">Pagtitiwala at Katapatan</td></tr>
+                    <tr><td>15</td><td class="flag-item">Patuloy na pagkasira ng mga pangako: "Magbabago ako" pero walang pagbabago.</td><td class="category">Pagtitiwala at Katapatan</td></tr>
+                    <tr><td>16</td><td class="flag-item">Pinansiyal na panlilihis: Nakatago ang utang, hiwalay na account, pinipilit kang bayaran ang kanilang mga bill.</td><td class="category">Pagtitiwala at Katapatan</td></tr>
+                    <tr><td>17</td><td class="flag-item">Kasinungalingan: Ang kuwento ay hindi sumasabay; hindi mapagkakatiwalaan sa mga pangako.</td><td class="category">Pagtitiwala at Katapatan</td></tr>
+                    <tr><td>18</td><td class="flag-item">Pag-uusap tungkol sa iyo nang negatibo: Ibinalita ang mga detalye sa iyong buhay sa iba nang masama.</td><td class="category">Pagtitiwala at Katapatan</td></tr>
+                    
+                    <!-- Respect and Boundaries -->
+                    <tr><td>19</td><td class="flag-item">Paggalaw ng iyong damdamin: "Ikaw ay masyadong sensitibo," "Humingi ka lang ng atensyon."</td><td class="category">Paggalang at mga Hangganan</td></tr>
+                    <tr><td>20</td><td class="flag-item">Paggalaw ng iyong mga pangangailangan: Palagi nilang pinoprioritisahan ang kanilang sarili nang walang kompromiso.</td><td class="category">Paggalang at mga Hangganan</td></tr>
+                    <tr><td>21</td><td class="flag-item">Panglilibak sa iyong interes/hobbies: Walang paggalang sa mga bagay na mahalaga sa iyo.</td><td class="category">Paggalang at mga Hangganan</td></tr>
+                    <tr><td>22</td><td class="flag-item">Pagpilit sa iyong sekswalidad: Ginagamit ang pagkabigo, pagpilit, hindi pansin sa "hindi".</td><td class="category">Paggalang at mga Hangganan</td></tr>
+                    <tr><td>23</td><td class="flag-item">Paggalaw ng iyong oras: Palagi na huli, bumabawi ng plano sa huling minuto.</td><td class="category">Paggalang at mga Hangganan</td></tr>
+                    <tr><td>24</td><td class="flag-item">Pagtalk mo habang ikaw ay nagsasalita: Hindi nakikinig, palagi na humaharang.</td><td class="category">Paggalang at mga Hangganan</td></tr>
+                    <tr><td>25</td><td class="flag-item">Paglilibak sa publiko: Pagtataksil o pagpapatumba sa iyo sa harap ng iba.</td><td class="category">Paggalang at mga Hangganan</td></tr>
+                    <tr><td>26</td><td class="flag-item">Paggalaw ng iyong opinyon: "Ang iyong mga ideya ay hindi mahalaga."</td><td class="category">Paggalang at mga Hangganan</td></tr>
+                    <tr><td>27</td><td class="flag-item">Paggalaw ng iyong oras: Hindi nakikinig, palagi na humaharang.</td><td class="category">Paggalang at mga Hangganan</td></tr>
+                    <tr><td>28</td><td class="flag-item">Walang pahintulot na pisikal na kontak: Hindi tinatanggap ng consent ang pisikal na kontak.</td><td class="category">Paggalang at mga Hangganan</td></tr>
+                    
+                    <!-- Control and Manipulation -->
+                    <tr><td>29</td><td class="flag-item">Paghihiwalay: Pinipigilan ka na makipag-ugnayan sa mga kaibigan/family, inililipat ka palabas ng suporta.</td><td class="category">Kontrol at Manipulasyon</td></tr>
+                    <tr><td>30</td><td class="flag-item">Pagmomonitor ng iyong mga gawain: Hinihingi ng patuloy na update sa iyong kinaroroonan.</td><td class="category">Kontrol at Manipulasyon</td></tr>
+                    <tr><td>31</td><td class="flag-item">Pagtakda ng iyong itsura: Pumupuna sa iyong damit, timbang, istilo ng buhok.</td><td class="category">Kontrol at Manipulasyon</td></tr>
+                    <tr><td>32</td><td class="flag-item">Pagkontrol sa pera: Kinukuha ang iyong pera, limitado ang access dito.</td><td class="category">Kontrol at Manipulasyon</td></tr>
+                    <tr><td>33</td><td class="flag-item">Mga pagbabanta: Malinaw o malapit na pagbabanta ng pinsala (sa iyo, sa kanilang sarili, sa ari).</td><td class="category">Kontrol at Manipulasyon</td></tr>
+                    <tr><td>34</td><td class="flag-item">Pagkakagambala ng kabutihan: Matinding pagpurii/ngayon ng regalo upang ma-manipula.</td><td class="category">Kontrol at Manipulasyon</td></tr>
+                    <tr><td>35</td><td class="flag-item">Ultimatum: "Gawin mo ito o iiwan kita/ibab breakup kita."</td><td class="category">Kontrol at Manipulasyon</td></tr>
+                    <tr><td>36</td><td class="flag-item">Pagwasak: Pagpapababa ng iyong mga layunin, relasyon, o oportunidad.</td><td class="category">Kontrol at Manipulasyon</td></tr>
+                    
+                    <!-- Emotional Health and Maturity -->
+                    <tr><td>37</td><td class="flag-item">Paglalagay ng kasalanan sa iba: Walang responsibilidad sa kanilang mga aksyon/konsekwensiya.</td><td class="category">Kalusugan Pang-emosyon at Pagkah成熟</td></tr>
+                    <tr><td>38</td><td class="flag-item">Di-resolbong nakaraang trauma: Ginagamit ang nakaraang pagdurusa bilang dahilan para sa kasalukuyang mapangahas na pag-uugali.</td><td class="category">Kalusugan Pang-emosyon at Pagkah成熟</td></tr>
+                    <tr><td>39</td><td class="flag-item">Mga problema sa adiksiyon (hindi naipag-aalaga): Paggamit ng alak/droga na malaki ang impluwensya sa relasyon.</td><td class="category">Kalusugan Pang-emosyon at Pagkah成熟</td></tr>
+                    <tr><td>40</td><td class="flag-item">Mga katangian ng narcissismo: Kasing-dami, kulang ng empatiya, nangangailangan ng patuloy na pagpaparangal.</td><td class="category">Kalusugan Pang-emosyon at Pagkah成熟</td></tr>
+                    <tr><td>41</td><td class="flag-item">Emosyonal na volatilidad: Ekstremong pagbabago ng mood; paglalakad sa mga itim na itlog.</td><td class="category">Kalusugan Pang-emosyon at Pagkah成熟</td></tr>
+                    <tr><td>42</td><td class="flag-item">Paglalaro ng biktima: Palagi na nagpapakita na sila ang nasaktan.</td><td class="category">Kalusugan Pang-emosyon at Pagkah成熟</td></tr>
+                    <tr><td>43</td><td class="flag-item">Kulang ng empatiya: Hindi kayang maunawaan o mag-alala sa iyong damdamin/perspektiba.</td><td class="category">Kalusugan Pang-emosyon at Pagkah成熟</td></tr>
+                    <tr><td>44</td><td class="flag-item">Kulang ng k成熟: Batang-on na pag-uugali, hindi kayang gampanan ang mga responsibilidad ng matanda.</td><td class="category">Kalusugan Pang-emosyon at Pagkah成熟</td></tr>
+                    <tr><td>45</td><td class="flag-item">Patuloy na negatibong/negatibong pag-iisip: Patuloy na reklamo, pagpapagod ng enerhiya.</td><td class="category">Kalusugan Pang-emosyon at Pagkah成熟</td></tr>
+                    <tr><td>46</td><td class="flag-item">Hindi kayang tanggapin ang konstruktibong puna: Pagtugon ng depensa imbis na pag-unlad.</td><td class="category">Kalusugan Pang-emosyon at Pagkah成熟</td></tr>
+                    
+                    <!-- Commitment and Future -->
+                    <tr><td>47</td><td class="flag-item">Pag-iwas sa label/tungkol sa hinaharap: Maliwanag na sagot kapag tinanong tungkol sa komitment.</td><td class="category">Komitment at Hinaharap</td></tr>
+                    <tr><td>48</td><td class="flag-item">Pagpapanatili ng mga opsyon: Pakikipag-flirt sa iba o pagpapanatili ng mga plano sa backup.</td><td class="category">Komitment at Hinaharap</td></tr>
+                    <tr><td>49</td><td class="flag-item">Pagiging trabaho/mga kaibigan laban sa iyo (palagi): Walang pagsisikap na balansehan.</td><td class="category">Komitment at Hinaharap</td></tr>
+                    <tr><td>50</td><td class="flag-item">Tumutol na makipag-ugnayan sa iyong pamilya/mga kaibigan: Pagkaantala ng integrasyon sa iyong buhay.</td><td class="category">Komitment at Hinaharap</td></tr>
+                    <tr><td>51</td><td class="flag-item">Pag-uusap tungkol sa paghihiwalay sa panahon ng pagtatalo: Pagbabanta na maghihiwalay sa impulsibo.</td><td class="category">Komitment at Hinaharap</td></tr>
+                    <tr><td>52</td><td class="flag-item">Hindi nag-iinvest sa mga karaniwang layunin: Indiferente tungkol sa pagbuo ng buhay nang sama-sama.</td><td class="category">Komitment at Hinaharap</td></tr>
+                    <tr><td>53</td><td class="flag-item">Nasa nakaraan pa rin: Patuloy na ihahambing ka sa mga ex o nananatiling nakas centrado sa mga pagkakamali sa nakaraan.</td><td class="category">Komitment at Hinaharap</td></tr>
+                    
+                    <!-- Mental and Physical Health -->
+                    <tr><td>54</td><td class="flag-item">Verbal abuse: Insulto, paghihina, paglalata.</td><td class="category">Kalusugan Pang-isip at Pisikal</td></tr>
+                    <tr><td>55</td><td class="flag-item">Pisikal na agresyon: Pagpuslit, pagtulak, pagpalo (kahit "nakakatawa" kung hindi tinanggap).</td><td class="category">Kalusugan Pang-isip at Pisikal</td></tr>
+                    <tr><td>56</td><td class="flag-item">Mga pagbabanta ng pagpapakamatay sa sarili: Ginagamit bilang kasangkapan sa manipulasyon.</td><td class="category">Kalusugan Pang-isip at Pisikal</td></tr>
+                    <tr><td>57</td><td class="flag-item">Pagpipigil ng pagmamahal bilang parusa: Tahimik na pagtrato o pagiging malamig.</td><td class="category">Kalusugan Pang-isip at Pisikal</td></tr>
+                    <tr><td>58</td><td class="flag-item">Ekstremong pangamba: Akusasyon ka ng paglilingkod nang walang basehan, paghanap sa iyong telepono nang obseso.</td><td class="category">Kalusugan Pang-isip at Pisikal</td></tr>
+                    <tr><td>59</td><td class="flag-item">Paranoia: Akusasyon ka ng mga bagay na walang basehan.</td><td class="category">Kalusugan Pang-isip at Pisikal</td></tr>
+                    <tr><td>60</td><td class="flag-item">Pag-iho ng galit: Ibabalik ang mga lumang pagtatalo upang masaktan ka.</td><td class="category">Kalusugan Pang-isip at Pisikal</td></tr>
+                    
+                    <!-- Digital and Social Media -->
+                    <tr><td>61</td><td class="flag-item">Hinihingi ng password/access: Kontrolling ang iyong presensya online.</td><td class="category">Digital at Sosyal Medya</td></tr>
+                    <tr><td>62</td><td class="flag-item">Pag-post tungkol sa iyo nang negatibo online: Vent sa publiko imbis na talakayin nang pribado.</td><td class="category">Digital at Sosyal Medya</td></tr>
+                    <tr><td>63</td><td class="flag-item">Pakikipag-flirt/o hindi wastong kontaktong online: Sa mga ex o estranyo.</td><td class="category">Digital at Sosyal Medya</td></tr>
+                    <tr><td>64</td><td class="flag-item">Pagtanggal ng mensahe/kasaysayan: Itinatakip ang mga landas ng komunikasyon.</td><td class="category">Digital at Sosyal Medya</td></tr>
+                    <tr><td>65</td><td class="flag-item">Tag ng iyong larawan/o pag-post tungkol sa iyo nang walang pahintulot: Lalo na kung negatibo.</td><td class="category">Digital at Sosyal Medya</td></tr>
+                    <tr><td>66</td><td class="flag-item">Paghahambing sa iyo sa iba online: Publiko o pribado.</td><td class="category">Digital at Sosyal Medya</td></tr>
+                    
+                    <!-- Family and Friends -->
+                    <tr><td>67</td><td class="flag-item">Paglilibak sa iyong mga mahal sa buhay: Tinatangka mong ihiwalay ka sa iyong pamilya/mga kaibigan.</td><td class="category">Pamilya at mga Kaibigan</td></tr>
+                    <tr><td>68</td><td class="flag-item">Paggawa sa iyo na pumili ng panig: Sa pagitan nila at ng iyong pamilya/mga kaibigan.</td><td class="category">Pamilya at mga Kaibigan</td></tr>
+                    <tr><td>69</td><td class="flag-item">Walang paggalang sa iyong pamilya/mga kaibigan: Masama o walang pagmamalasakit sa mga tao na mahalaga sa iyo.</td><td class="category">Pamilya at mga Kaibigan</td></tr>
+                    <tr><td>70</td><td class="flag-item">Hindi nakakasundo sa iyong mga anak (kung naaapektuhan): Walang pagmamalasakit o masama sa iyong mga anak.</td><td class="category">Pamilya at mga Kaibigan</td></tr>
+                    
+                    <!-- Financial Management -->
+                    <tr><td>71</td><td class="flag-item">Maraming paggastos: Buhay nang higit sa kakayahan, nagkakaroon ng utang.</td><td class="category">Pagpapatakbo ng Pera</td></tr>
+                    <tr><td>72</td><td class="flag-item">Tumutol na magbigay ng pantay na kontribusyon: Hindi nagbabayad ng bahagi ng mga bayarin o umaasa na ikaw ang magbayad ng lahat.</td><td class="category">Pagpapatakbo ng Pera</td></tr>
+                    <tr><td>73</td><td class="flag-item">Paggamit ng pera sa mga bisyo (pagsusugal/adiksiyon): Nagkakaroon ng utang sa mga bisyo.</td><td class="category">Pagpapatakbo ng Pera</td></tr>
+                    <tr><td>74</td><td class="flag-item">Itinatakip ang mga pagbili/utang: Sikreto sa pinansyal.</td><td class="category">Pagpapatakbo ng Pera</td></tr>
+                    <tr><td>75</td><td class="flag-item">Paupong umuutang nang paulit-ulit na hindi babayaran: Paggamit sa iyong kagandahan.</td><td class="category">Pagpapatakbo ng Pera</td></tr>
+                    
+                    <!-- Living Together -->
+                    <tr><td>76</td><td class="flag-item">Hindi gumagawa ng bahagi ng gawaing-bahay: Iniwan ang lahat ng gawain sa iyong likod.</td><td class="category">Kapag Nakatira Nang Magkasama</td></tr>
+                    <tr><td>77</td><td class="flag-item">Walang paggalang sa iyong espasyo: Pumasok sa mga kwarto nang walang pagpapaalam, gumagamit ng iyong mga ari nang walang pahintulot.</td><td class="category">Kapag Nakatira Nang Magkasama</td></tr>
+                    <tr><td>78</td><td class="flag-item">Kalat at tamad: Lumilikha ng isang hindi kaaya-aya na kapaligiran.</td><td class="category">Kapag Nakatira Nang Magkasama</td></tr>
+                    <tr><td>79</td><td class="flag-item">Hindi mapagkakatiwalaan sa mga bayarin/renta: Nagdudulot ng pinansiyal na stress.</td><td class="category">Kapag Nakatira Nang Magkasama</td></tr>
+                    
+                    <!-- Other Important Flags -->
+                    <tr><td>80</td><td class="flag-item">Katigasan: Hindi kayang mag-adopt o mag-compromise sa kahit ano.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>81</td><td class="flag-item">Kulang ng ambisyon: Patuloy na apatia tungkol sa paglago o pag-unlad.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>82</td><td class="flag-item">Iba't ibang halagahang pangunahin: Fundamental na hindi pagkakasundo sa relihiyon, mga anak, estilo ng buhay na hindi maayos.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>83</td><td class="flag-item">Sekswal na hindi compatible (hindi nais na suriin): Hindi tinutugunan ang iyong mga pangangailangan o mga kagustuhan.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>84</td><td class="flag-item">Patuloy na pagiging huli: Paggalaw ng iyong oras.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>85</td><td class="flag-item">Mahinang kalinisan: Pagpapabaya sa pangunahing pag-aalaga ng sarili na nakakaapekto sa relasyon.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>86</td><td class="flag-item">Alerdya sa mga hayop/mga anak (kung naaapektuhan): Hindi nais na mag-adjust.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>87</td><td class="flag-item">Tumutol na humingi ng tulong: Kapag natuklasan ang mga problema sa relasyon.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>88</td><td class="flag-item">Ginagamit ang mga anak bilang pawn: Sa mga argumento o kaso ng pag-aalaga (kung naaapektuhan).</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>89</td><td class="flag-item">Kasamaan sa mga hayop: Isang malakas na indikador ng potensyal na karahasan.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>90</td><td class="flag-item">Masaya sa iyong pagdurusa: Nagkakaroon ng kasiyahan mula sa pagkakaroon ng ikaw na masakit.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>91</td><td class="flag-item">Kulang ng personal na pag-unlad: Nanatiling stagnant, tumututol na matuto o mag-improve.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>92</td><td class="flag-item">Patuloy na procrastination: Nakakaapekto sa mga karaniwang responsibilidad at mapagkakatiwalaan.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>93</td><td class="flag-item">Maraming pakikipag-flirt habang nasa relasyon: Paglabag sa hangganan.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>94</td><td class="flag-item">Hindi kayang igalang ang iyong tagumpay: Poot o pagkagalit imbis na suporta.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>95</td><td class="flag-item">Gumagawa ng mga biro sa iyong gastos: Lalo na sa publiko o tungkol sa mga sensitibong paksa.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>96</td><td class="flag-item">Paggalaw sa iyong pagkatao: "Ikaw ay maganda kung ikaw ay gawin mo..."</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>97</td><td class="flag-item">Ghosting/Hot-cold na pag-uugali: Alternating sa pagitan ng matinding pagmamahal at pag-withdraw.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>98</td><td class="flag-item">Love-bombing na sinundan ng devaluasyon: Klasikong siklo ng pang-aabuso.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>99</td><td class="flag-item">Paggalaw ng iyong mga tagumpay: "Iyan ay hindi isang malaking bagay."</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                    <tr><td>100</td><td class="flag-item">Naramdaman mong napapagod, nahihirapan, o hindi masaya: Ang iyong gut feeling ay madalas ang pinaka-tumpak na senyas.</td><td class="category">Iba Pang Mahahalagang Bandila</td></tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <footer style="text-align: center; margin-top: 30px; color: #999;">
+            <p>Tandaan: Ang malusog na relasyon ay nakabatay sa **mutwal na paggalang, tiwala, bukas na komunikasyon, suporta, at pagkakapantay-pantay.**</p>
+            <p>Kung palagi kang nararamdaman na hindi pinagagalang, hindi pinakinggan, hindi ligtas, o hindi masaya, mahalaga na i-prioritize ang iyong kalusugan. Humingi ng tulong mula sa mga taong pinagkakatiwalaan mo o sa terapist.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+
+        // Add click event listeners to all flag items
+        document.querySelectorAll('.flag-item').forEach(item => {
+            item.addEventListener('click', function() {
+                // Apply visual effects
+                this.classList.add('glow-effect');
+                
+                // Change image properties (if applicable)
+                if (this.querySelector('img')) {
+                    this.querySelector('img').classList.add('hue-saturation');
+                }
+                
+                // Speak the text content
+                speakText(this.textContent.trim());
+                
+                // Remove effects after 2 seconds
+                setTimeout(() => {
+                    this.classList.remove('glow-effect');
+                    if (this.querySelector('img')) {
+                        this.querySelector('img').classList.remove('hue-saturation');
+                    }
+                }, 2000);
+            });
+        });
+
+        // Function to speak text
+        function speakText(text) {
+            if (!synth) return;
+            
+            // Cancel any ongoing speech
+            synth.cancel();
+            
+            // Create utterance
+            const utterance = new SpeechSynthesisUtterance(text);
+            
+            // Configure voice (try to find Tagalog voice)
+            const voices = synth.getVoices();
+            const tagalogVoice = voices.find(voice => 
+                voice.lang.includes('fil') || 
+                voice.name.toLowerCase().includes('tagalog')
+            ) || voices[0]; // Fallback to first available voice
+            
+            utterance.voice = tagalogVoice;
+            utterance.rate = 0.8;
+            utterance.pitch = 1.0;
+            
+            // Speak repeatedly until stopped
+            let repeatCount = 0;
+            const speakInterval = setInterval(() => {
+                if (repeatCount >= 3) {
+                    clearInterval(speakInterval);
+                    return;
+                }
+                synth.speak(utterance);
+                repeatCount++;
+            }, 3000); // Repeat every 3 seconds
+            
+            // Stop after 10 seconds total
+            setTimeout(() => {
+                clearInterval(speakInterval);
+                synth.cancel();
+            }, 10000);
+        }
+    </script>
+</body>
+</html>
